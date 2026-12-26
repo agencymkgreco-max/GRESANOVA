@@ -35,5 +35,3 @@ QUÉ CAMBIÓ
 
 PENDIENTE DE TU PARTE
   - equipo.html: las 4 tarjetas dicen "Nombre por definir" y tienen texto de ejemplo.
-  - Revisa las cifras: el sitio dice "+20%" (arriba) y "+23%" (gráfica),
-    y "15%" de garantía. Conviene que no se contradigan.

@@ -443,8 +443,28 @@ footer{border-top:1px solid var(--edge-soft);padding-block:clamp(40px,5vw,64px)}
   width:50px;height:50px;display:grid;place-items:center;border:1px solid var(--edge);
   background:rgba(11,14,16,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   color:var(--label);transition:color .35s,border-color .35s,transform .45s var(--ease)}
-.wa:hover{color:var(--text);border-color:var(--label);transform:translateY(-2px)}
+.wa:hover,.wa:focus-visible{color:#fff;background:#25D366;border-color:#25D366;
+  transform:translateY(-3px) scale(1.05);box-shadow:0 0 18px rgba(37,211,102,.4);
+  animation:wa-pulse 1.5s ease-in-out infinite}
 .wa svg{width:21px;height:21px}
+.wa::before{content:"Agenda la Valoración para tu empresa ya! Gratis! Hoy!";
+  position:absolute;right:0;bottom:calc(100% + 12px);width:max-content;max-width:min(300px,calc(100vw - 32px));
+  padding:12px 16px;border:1px solid rgba(37,211,102,.55);border-radius:10px;
+  background:#25D366;color:#082B15;font-family:var(--sans);font-size:.9rem;font-weight:700;
+  line-height:1.35;text-align:center;white-space:normal;box-shadow:0 8px 28px rgba(0,0,0,.24);cursor:pointer;
+  opacity:0;visibility:hidden;transform:translateY(8px);
+  animation:wa-invite 30s ease-in-out 8s infinite}
+@keyframes wa-invite{
+  0%,2%,21%,100%{opacity:0;visibility:hidden;transform:translateY(8px)}
+  3%{visibility:visible}
+  5%,17%{opacity:1;visibility:visible;transform:translateY(0)}
+  20%{opacity:0;visibility:visible}
+}
+@keyframes wa-pulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.42)}
+  50%{box-shadow:0 0 0 8px rgba(37,211,102,0)}
+}
+@media(prefers-reduced-motion:reduce){.wa::before{animation:none}}
 
 
 /* ═══ HAZ ANAMÓRFICO — luz de estudio entrando por la esquina ═══ */
