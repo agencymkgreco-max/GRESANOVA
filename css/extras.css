@@ -97,3 +97,9 @@ body.claro .nav.on-light.stuck{border-color:rgba(20,25,29,.13);
   .nav.stuck{padding-inline:14px 8px}
 }
 @media(prefers-reduced-motion:reduce){.fx-tilt.fx-ok{transform:none}}
+
+/* ── 6. Estilo más sobrio: sin cápsulas ni palabras resaltadas en los títulos ── */
+body.claro .pill{padding:0;border:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+body.claro .pill i{display:none}
+body.claro h1 em,body.claro h2 em,body.claro h1 em *,body.claro h2 em *{font-style:normal;font-weight:inherit;color:inherit;background:none;-webkit-text-fill-color:currentColor;text-shadow:none}
+.symp li::before{content:"–"}
